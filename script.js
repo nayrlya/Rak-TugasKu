@@ -54,7 +54,7 @@ function toast(m) {
   setTimeout(() => t.classList.remove("show"), 2000);
 }
 
-/* ---------- Tugas ---------- */
+
 function visibleTasks() {
   const q = $("search").value.trim().toLowerCase();
   let list = state.tasks.filter(
@@ -178,7 +178,7 @@ $("clearDone").addEventListener("click", () => {
   }
 });
 
-/* ---------- Slide ---------- */
+
 function go(i) {
   slide = Math.max(0, Math.min(2, i));
   $("track").style.transform = `translateX(-${slide * 100}%)`;
@@ -204,7 +204,7 @@ $("track").addEventListener("touchend", (e) => {
   x0 = null;
 });
 
-/* ---------- Timer fokus ---------- */
+
 let mins = 25,
   left = 25 * 60,
   timer = null;
@@ -246,7 +246,7 @@ document.querySelectorAll("[data-m]").forEach((b) =>
   }),
 );
 
-/* ---------- Target baca ---------- */
+
 function todayLog() {
   const v = state.pages[today()];
   if (typeof v === "number") state.pages[today()] = v ? [v] : [];
@@ -305,7 +305,7 @@ $("resetRead").addEventListener("click", () => {
   }
 });
 
-/* ---------- Acak, cadangan, tema ---------- */
+
 $("pick").addEventListener("click", () => {
   const open = state.tasks.filter((t) => !t.done);
   $("picked").textContent = open.length
